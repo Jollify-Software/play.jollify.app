@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Play a Jollify file</title>
+    <meta name="description" content="Play a .jollify file in your browser: presentations, reports, websites and 3D scenes, with nothing to install.">
+    <!-- PRODUCTION-PLAN G1: the player page. It runs on an address of its own (play.jollify.app), apart from the
+         editor, because it plays files people are sent: their pages never run where your documents are kept. -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <style>
+        html, body { margin: 0; min-height: 100%; }
+        body { font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f6f7fb; color: #1d2433; }
+        @media (prefers-color-scheme: dark) { body { background: #14171f; color: #e6e9f0; } }
+    </style>
+    <script type="module" src="build/play.js"></script>
+</head>
+<body>
+    <jollify-play></jollify-play>
+    <noscript>Playing a Jollify file here needs JavaScript. You can also play it in the Jollify app.</noscript>
+</body>
+</html>
